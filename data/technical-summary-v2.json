@@ -1,6 +1,6 @@
 {
   "schema_version": "technical-summary-v2",
-  "generated_at": "2026-12-09T07:40:10.151Z",
+  "generated_at": "2026-12-09T13:00:14.137Z",
   "purpose": "テクニカル局面を確定し、現在判定と将来の変化兆候を分けて確認する",
   "data_quality": {
     "status": "ok",
@@ -8,9 +8,9 @@
     "analysis_basis": "2026-12-09までの資産別確定日足",
     "price_type": "清算値・終値",
     "next_update": "次営業日",
-    "last_success_at": "2026-12-09T07:40:04.239Z",
-    "latest_attempt_at": "2026-12-09T07:40:04.239Z",
-    "stale_after": "2026-12-10T07:40:04.239Z",
+    "last_success_at": "2026-12-09T13:00:05.715Z",
+    "latest_attempt_at": "2026-12-09T13:00:05.715Z",
+    "stale_after": "2026-12-10T13:00:05.715Z",
     "available_asset_count": 5,
     "required_asset_count": 5,
     "stop_reasons": []
@@ -602,15 +602,15 @@
   "daily_reversal": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-09T07:32:02Z",
+    "source_updated_at": "2026-12-09T12:47:03Z",
     "state": "flat",
     "side": null,
-    "reason": "直近5営業日の動きは -440 円（ATRの0.26倍）で、行き過ぎていません",
-    "close": 59930,
-    "reference": 60370,
-    "move": -440,
-    "move_atr": -0.26,
-    "as_of": "2026-12-07T15:00:00Z",
+    "reason": "直近5営業日の動きは -1,500 円（ATRの0.93倍）で、行き過ぎていません",
+    "close": 59250,
+    "reference": 60750,
+    "move": -1500,
+    "move_atr": -0.93,
+    "as_of": "2026-12-08T15:00:00Z",
     "lookback_sessions": 5,
     "threshold_atr": 1,
     "horizon_sessions": 5,
@@ -619,7 +619,7 @@
   "buy_setup": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-09T07:32:02Z",
+    "source_updated_at": "2026-12-09T12:47:03Z",
     "state": "off",
     "reason": "きょうの引けで材料がそろったのは 0 個で、2 個に届いていません",
     "rule_version": "basecalc_buy_setup_2026_09_03_v1",
@@ -628,17 +628,17 @@
     "entered_on": null,
     "sessions_held": null,
     "sessions_left": null,
-    "as_of": "2026-12-07T15:00:00Z"
+    "as_of": "2026-12-08T15:00:00Z"
   },
   "five_day_odds": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-09T07:32:02Z",
+    "source_updated_at": "2026-12-09T12:47:03Z",
     "rule_version": "basecalc_five_day_odds_2026_09_27_v1",
-    "as_of": "2026-12-07T15:00:00Z",
+    "as_of": "2026-12-08T15:00:00Z",
     "horizon_sessions": 5,
     "window_years": 10,
-    "window_start": "2016-12-08",
+    "window_start": "2016-12-09",
     "materials": [
       {
         "key": "buy_setup",
