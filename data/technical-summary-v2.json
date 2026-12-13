@@ -1,19 +1,21 @@
 {
   "schema_version": "technical-summary-v2",
-  "generated_at": "2026-12-13T13:00:13.494Z",
+  "generated_at": "2026-12-13T23:00:11.953Z",
   "purpose": "テクニカル局面を確定し、現在判定と将来の変化兆候を分けて確認する",
   "data_quality": {
-    "status": "ok",
-    "label": "正常",
+    "status": "partial",
+    "label": "一部データ不足",
     "analysis_basis": "2026-12-11までの資産別確定日足",
     "price_type": "清算値・終値",
-    "next_update": "次営業日",
-    "last_success_at": "2026-12-13T13:00:05.384Z",
-    "latest_attempt_at": "2026-12-13T13:00:05.384Z",
-    "stale_after": "2026-12-14T13:00:05.384Z",
-    "available_asset_count": 5,
+    "next_update": "不足データの再取得待ち",
+    "last_success_at": "2026-12-13T23:00:05.783Z",
+    "latest_attempt_at": "2026-12-13T23:00:05.783Z",
+    "stale_after": "2026-12-14T23:00:05.783Z",
+    "available_asset_count": 4,
     "required_asset_count": 5,
-    "stop_reasons": []
+    "stop_reasons": [
+      "USDJPYの日足不足"
+    ]
   },
   "primary_assessment": {
     "asset_code": "NK225_FUT",
@@ -55,7 +57,7 @@
       "label": "日経先物",
       "status": "available",
       "status_label": "取得済み",
-      "price": 57760,
+      "price": 58580,
       "price_type": "清算値",
       "as_of": "2026-12-11",
       "current_phase": {
@@ -89,9 +91,9 @@
         }
       },
       "direction_scores": {
-        "long": 23,
-        "range": 43,
-        "short": 34,
+        "long": 24,
+        "range": 44,
+        "short": 32,
         "metric_kind": "directional_fit_not_probability"
       },
       "forecasts": {
@@ -102,7 +104,7 @@
           "direction_label": "下落",
           "confidence": "medium",
           "confidence_label": "中",
-          "confidence_score": 69,
+          "confidence_score": 70,
           "confidence_basis": "この資産・期間で方向指標が一致している度合い",
           "summary": "短期の勢いから下落を基本とします。",
           "reasons": [
@@ -110,7 +112,7 @@
             "MACDが上向き",
             "10日騰落が下向き"
           ],
-          "change_condition": "抵抗線 62,170 を終値で上回る"
+          "change_condition": "抵抗線 61,900 を終値で上回る"
         },
         "one_month": {
           "horizon": "one_month",
@@ -119,7 +121,7 @@
           "direction_label": "下落",
           "confidence": "high",
           "confidence_label": "高",
-          "confidence_score": 77,
+          "confidence_score": 78,
           "confidence_basis": "この資産・期間で方向指標が一致している度合い",
           "summary": "中期の平均線構造から下落を基本とします。",
           "reasons": [
@@ -127,31 +129,31 @@
             "現在局面が下向き",
             "DMIが下向き"
           ],
-          "change_condition": "抵抗線 62,170 を終値で上回る"
+          "change_condition": "抵抗線 61,900 を終値で上回る"
         }
       },
       "details": {
         "indicators": {
-          "ema20": 59841.217932,
-          "ema50": 61578.103272,
-          "rsi14": 41.003,
-          "macd": -702.258488,
-          "macd_signal": -825.372393,
-          "macd_histogram": 123.113905,
-          "atr14": 1643.06836,
-          "atr_percent": 2.845,
-          "adx14": 17.118,
-          "plus_di14": 22.193,
-          "minus_di14": 29.89,
-          "bollinger_upper": 62026.68987,
-          "bollinger_middle": 59357,
-          "bollinger_lower": 56687.31013,
-          "bollinger_bandwidth": 8.995,
-          "roc10": -1.819
+          "ema20": 59746.841198,
+          "ema50": 61451.892347,
+          "rsi14": 44.271,
+          "macd": -639.531666,
+          "macd_signal": -791.491733,
+          "macd_histogram": 151.960067,
+          "atr14": 1637.850514,
+          "atr_percent": 2.796,
+          "adx14": 21.965,
+          "plus_di14": 20.318,
+          "minus_di14": 33.521,
+          "bollinger_upper": 62401.079032,
+          "bollinger_middle": 59106.5,
+          "bollinger_lower": 55811.920968,
+          "bollinger_bandwidth": 11.148,
+          "roc10": -0.661
         },
         "levels": {
-          "support": 56420,
-          "resistance": 62170
+          "support": 54400,
+          "resistance": 61900
         },
         "data_quality": {
           "valid_bars": 252,
@@ -493,116 +495,22 @@
     {
       "code": "USDJPY",
       "label": "USDJPY",
-      "status": "available",
-      "status_label": "取得済み",
-      "price": 161.093994,
+      "status": "unavailable",
+      "status_label": "価格更新停止",
+      "price": 161.358002,
       "price_type": "終値",
-      "as_of": "2026-12-10",
-      "current_phase": {
-        "key": "range",
-        "label": "レンジ",
-        "confirmed": true,
-        "summary": "上昇・下落のどちらも確定せず、往来が中心です。",
-        "reasons": [
-          "価格は20日平均を上回っています。",
-          "20日平均は50日平均を上回っています。",
-          "MACDの勢いは上向きです。"
-        ]
-      },
-      "change_signals": {
-        "improvement": {
-          "active": true,
-          "label": "改善兆候あり",
-          "triggers": [
-            "MACDの勢いが上向き",
-            "10日騰落がプラス",
-            "+DIが-DIを上回る"
-          ]
-        },
-        "deterioration": {
-          "active": false,
-          "label": "悪化兆候は未確定",
-          "triggers": []
-        }
-      },
-      "direction_scores": {
-        "long": 16,
-        "range": 39,
-        "short": 45,
-        "metric_kind": "directional_fit_not_probability"
-      },
-      "forecasts": {
-        "two_weeks": {
-          "horizon": "two_weeks",
-          "label": "2週間",
-          "direction": "bullish",
-          "direction_label": "上昇",
-          "confidence": "high",
-          "confidence_label": "高",
-          "confidence_score": 88,
-          "confidence_basis": "この資産・期間で方向指標が一致している度合い",
-          "summary": "短期の勢いから上昇を基本とします。",
-          "reasons": [
-            "価格と20日平均が上向き",
-            "MACDが上向き",
-            "10日騰落が上向き"
-          ],
-          "change_condition": "支持線 158.54 を終値で下回る"
-        },
-        "one_month": {
-          "horizon": "one_month",
-          "label": "1か月",
-          "direction": "bullish",
-          "direction_label": "上昇",
-          "confidence": "high",
-          "confidence_label": "高",
-          "confidence_score": 82,
-          "confidence_basis": "この資産・期間で方向指標が一致している度合い",
-          "summary": "中期の平均線構造から上昇を基本とします。",
-          "reasons": [
-            "20日・50日平均が上向き",
-            "DMIが上向き",
-            "価格と20日平均が上向き"
-          ],
-          "change_condition": "支持線 158.54 を終値で下回る"
-        }
-      },
-      "details": {
-        "indicators": {
-          "ema20": 159.816955,
-          "ema50": 159.071921,
-          "rsi14": 65.953,
-          "macd": 0.621811,
-          "macd_signal": 0.522708,
-          "macd_histogram": 0.099103,
-          "atr14": 0.90663,
-          "atr_percent": 0.563,
-          "adx14": 16.072,
-          "plus_di14": 26.221,
-          "minus_di14": 12.797,
-          "bollinger_upper": 161.124013,
-          "bollinger_middle": 159.838149,
-          "bollinger_lower": 158.552285,
-          "bollinger_bandwidth": 1.609,
-          "roc10": 1.15
-        },
-        "levels": {
-          "support": 158.544998,
-          "resistance": 161.460007
-        },
-        "data_quality": {
-          "valid_bars": 246,
-          "excluded_bars": 13,
-          "minimum_bars": 60,
-          "future_data_used": false
-        }
-      }
+      "as_of": "2026-12-11T21:59:00.000Z",
+      "current_phase": null,
+      "change_signals": null,
+      "direction_scores": null,
+      "forecasts": null,
+      "details": null
     }
   ],
   "daily_reversal": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-13T12:47:03Z",
+    "source_updated_at": "2026-12-13T22:47:04Z",
     "state": "long",
     "side": "long",
     "reason": "直近5営業日で 2,490 円の下げすぎ（ATRの1.52倍）。次の5営業日は買いへ寄ります",
@@ -619,7 +527,7 @@
   "buy_setup": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-13T12:47:03Z",
+    "source_updated_at": "2026-12-13T22:47:04Z",
     "state": "off",
     "reason": "きょうの引けで材料がそろったのは 0 個で、2 個に届いていません",
     "rule_version": "basecalc_buy_setup_2026_09_03_v1",
@@ -633,7 +541,7 @@
   "five_day_odds": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-13T12:47:03Z",
+    "source_updated_at": "2026-12-13T22:47:04Z",
     "rule_version": "basecalc_five_day_odds_2026_09_27_v1",
     "as_of": "2026-12-10T15:00:00Z",
     "horizon_sessions": 5,
