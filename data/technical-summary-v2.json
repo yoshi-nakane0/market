@@ -1,6 +1,6 @@
 {
   "schema_version": "technical-summary-v2",
-  "generated_at": "2026-12-14T07:40:12.118Z",
+  "generated_at": "2026-12-14T13:00:14.934Z",
   "purpose": "テクニカル局面を確定し、現在判定と将来の変化兆候を分けて確認する",
   "data_quality": {
     "status": "ok",
@@ -8,9 +8,9 @@
     "analysis_basis": "2026-12-14までの資産別確定日足",
     "price_type": "清算値・終値",
     "next_update": "次営業日",
-    "last_success_at": "2026-12-14T07:40:03.942Z",
-    "latest_attempt_at": "2026-12-14T07:40:03.942Z",
-    "stale_after": "2026-12-15T07:40:03.942Z",
+    "last_success_at": "2026-12-14T13:00:04.708Z",
+    "latest_attempt_at": "2026-12-14T13:00:04.708Z",
+    "stale_after": "2026-12-15T13:00:04.708Z",
     "available_asset_count": 5,
     "required_asset_count": 5,
     "stop_reasons": []
@@ -603,15 +603,15 @@
   "daily_reversal": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-14T07:32:03Z",
-    "state": "long",
-    "side": "long",
-    "reason": "直近5営業日で 2,490 円の下げすぎ（ATRの1.52倍）。次の5営業日は買いへ寄ります",
-    "close": 57760,
-    "reference": 60250,
-    "move": -2490,
-    "move_atr": -1.52,
-    "as_of": "2026-12-10T15:00:00Z",
+    "source_updated_at": "2026-12-14T12:47:03Z",
+    "state": "flat",
+    "side": null,
+    "reason": "直近5営業日の動きは -620 円（ATRの0.38倍）で、行き過ぎていません",
+    "close": 58940,
+    "reference": 59560,
+    "move": -620,
+    "move_atr": -0.38,
+    "as_of": "2026-12-13T15:00:00Z",
     "lookback_sessions": 5,
     "threshold_atr": 1,
     "horizon_sessions": 5,
@@ -620,7 +620,7 @@
   "buy_setup": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-14T07:32:03Z",
+    "source_updated_at": "2026-12-14T12:47:03Z",
     "state": "off",
     "reason": "きょうの引けで材料がそろったのは 0 個で、2 個に届いていません",
     "rule_version": "basecalc_buy_setup_2026_09_03_v1",
@@ -629,17 +629,17 @@
     "entered_on": null,
     "sessions_held": null,
     "sessions_left": null,
-    "as_of": "2026-12-10T15:00:00Z"
+    "as_of": "2026-12-13T15:00:00Z"
   },
   "five_day_odds": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-14T07:32:03Z",
+    "source_updated_at": "2026-12-14T12:47:03Z",
     "rule_version": "basecalc_five_day_odds_2026_09_27_v1",
-    "as_of": "2026-12-10T15:00:00Z",
+    "as_of": "2026-12-13T15:00:00Z",
     "horizon_sessions": 5,
     "window_years": 10,
-    "window_start": "2016-12-11",
+    "window_start": "2016-12-14",
     "materials": [
       {
         "key": "buy_setup",
@@ -649,7 +649,7 @@
       {
         "key": "oversold",
         "label": "5日で下げすぎ",
-        "active": true
+        "active": false
       },
       {
         "key": "below_average",
@@ -658,14 +658,14 @@
       }
     ],
     "overbought": false,
-    "situation": "two_or_more",
-    "situation_label": "買いの材料が2つ以上",
-    "samples": 501,
-    "up_count": 313,
-    "up_rate": 62.5,
+    "situation": "one",
+    "situation_label": "買いの材料が1つ",
+    "samples": 689,
+    "up_count": 400,
+    "up_rate": 58.1,
     "side": "long",
-    "side_rate": 62.5,
-    "reason": "直近10年で「買いの材料が2つ以上」だった501日のうち、5営業日後に上がったのは313日（62.5%）"
+    "side_rate": 58.1,
+    "reason": "直近10年で「買いの材料が1つ」だった689日のうち、5営業日後に上がったのは400日（58.1%）"
   },
   "notes": [
     "現在局面は確定済み日足から分類し、改善・悪化兆候とは分離しています。",
