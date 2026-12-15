@@ -1,16 +1,16 @@
 {
   "schema_version": "technical-summary-v2",
-  "generated_at": "2026-12-15T02:40:10.491Z",
+  "generated_at": "2026-12-15T07:40:11.324Z",
   "purpose": "テクニカル局面を確定し、現在判定と将来の変化兆候を分けて確認する",
   "data_quality": {
     "status": "ok",
     "label": "正常",
-    "analysis_basis": "2026-12-14までの資産別確定日足",
+    "analysis_basis": "2026-12-15までの資産別確定日足",
     "price_type": "清算値・終値",
     "next_update": "次営業日",
-    "last_success_at": "2026-12-15T02:40:04.161Z",
-    "latest_attempt_at": "2026-12-15T02:40:04.161Z",
-    "stale_after": "2026-12-16T02:40:04.161Z",
+    "last_success_at": "2026-12-15T07:40:04.013Z",
+    "latest_attempt_at": "2026-12-15T07:40:04.013Z",
+    "stale_after": "2026-12-16T07:40:04.013Z",
     "available_asset_count": 5,
     "required_asset_count": 5,
     "stop_reasons": []
@@ -55,9 +55,9 @@
       "label": "日経先物",
       "status": "available",
       "status_label": "取得済み",
-      "price": 58220,
+      "price": 58330,
       "price_type": "清算値",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "current_phase": {
         "key": "downturn_transition",
         "label": "下落転換",
@@ -102,7 +102,7 @@
           "direction_label": "下落",
           "confidence": "medium",
           "confidence_label": "中",
-          "confidence_score": 69,
+          "confidence_score": 68,
           "confidence_basis": "この資産・期間で方向指標が一致している度合い",
           "summary": "短期の勢いから下落を基本とします。",
           "reasons": [
@@ -110,7 +110,7 @@
             "MACDが上向き",
             "10日騰落が下向き"
           ],
-          "change_condition": "抵抗線 61,900 を終値で上回る"
+          "change_condition": "抵抗線 62,170 を終値で上回る"
         },
         "one_month": {
           "horizon": "one_month",
@@ -127,31 +127,31 @@
             "現在局面が下向き",
             "DMIが下向き"
           ],
-          "change_condition": "抵抗線 61,900 を終値で上回る"
+          "change_condition": "抵抗線 62,170 を終値で上回る"
         }
       },
       "details": {
         "indicators": {
-          "ema20": 59601.42775,
-          "ema50": 61325.164403,
-          "rsi14": 43.136,
-          "macd": -690.029747,
-          "macd_signal": -771.199337,
-          "macd_histogram": 81.16959,
-          "atr14": 1593.718335,
-          "atr_percent": 2.737,
-          "adx14": 21.812,
-          "plus_di14": 21.406,
-          "minus_di14": 31.988,
-          "bollinger_upper": 62163.915962,
-          "bollinger_middle": 58967.5,
-          "bollinger_lower": 55771.084038,
-          "bollinger_bandwidth": 10.841,
-          "roc10": -2.983
+          "ema20": 59619.636448,
+          "ema50": 61351.376176,
+          "rsi14": 43.716,
+          "macd": -729.301648,
+          "macd_signal": -785.230745,
+          "macd_histogram": 55.929096,
+          "atr14": 1571.523228,
+          "atr_percent": 2.694,
+          "adx14": 15.974,
+          "plus_di14": 23.088,
+          "minus_di14": 28.128,
+          "bollinger_upper": 61738.181994,
+          "bollinger_middle": 59175.5,
+          "bollinger_lower": 56612.818006,
+          "bollinger_bandwidth": 8.661,
+          "roc10": -3.379
         },
         "levels": {
-          "support": 54400,
-          "resistance": 61900
+          "support": 56420,
+          "resistance": 62170
         },
         "data_quality": {
           "valid_bars": 252,
@@ -601,7 +601,7 @@
   "daily_reversal": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-15T02:32:03Z",
+    "source_updated_at": "2026-12-15T07:32:03Z",
     "state": "flat",
     "side": null,
     "reason": "直近5営業日の動きは -620 円（ATRの0.38倍）で、行き過ぎていません",
@@ -618,7 +618,7 @@
   "buy_setup": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-15T02:32:03Z",
+    "source_updated_at": "2026-12-15T07:32:03Z",
     "state": "off",
     "reason": "きょうの引けで材料がそろったのは 0 個で、2 個に届いていません",
     "rule_version": "basecalc_buy_setup_2026_09_03_v1",
@@ -632,7 +632,7 @@
   "five_day_odds": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-15T02:32:03Z",
+    "source_updated_at": "2026-12-15T07:32:03Z",
     "rule_version": "basecalc_five_day_odds_2026_09_27_v1",
     "as_of": "2026-12-13T15:00:00Z",
     "horizon_sessions": 5,
