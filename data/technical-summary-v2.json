@@ -1,16 +1,16 @@
 {
   "schema_version": "technical-summary-v2",
-  "generated_at": "2026-12-17T02:40:10.082Z",
+  "generated_at": "2026-12-17T07:40:09.391Z",
   "purpose": "テクニカル局面を確定し、現在判定と将来の変化兆候を分けて確認する",
   "data_quality": {
     "status": "ok",
     "label": "正常",
-    "analysis_basis": "2026-12-16までの資産別確定日足",
+    "analysis_basis": "2026-12-17までの資産別確定日足",
     "price_type": "清算値・終値",
     "next_update": "次営業日",
-    "last_success_at": "2026-12-17T02:40:03.914Z",
-    "latest_attempt_at": "2026-12-17T02:40:03.914Z",
-    "stale_after": "2026-12-18T02:40:03.914Z",
+    "last_success_at": "2026-12-17T07:40:03.385Z",
+    "latest_attempt_at": "2026-12-17T07:40:03.385Z",
+    "stale_after": "2026-12-18T07:40:03.385Z",
     "available_asset_count": 5,
     "required_asset_count": 5,
     "stop_reasons": []
@@ -19,15 +19,14 @@
     "asset_code": "NK225_FUT",
     "asset_label": "日経先物",
     "current_phase": {
-      "key": "downturn_transition",
-      "label": "下落転換",
+      "key": "range",
+      "label": "レンジ",
       "confirmed": true,
-      "summary": "下向きの材料がそろい、下落局面への移行を確認しました。",
+      "summary": "上昇・下落のどちらも確定せず、往来が中心です。",
       "reasons": [
-        "価格は20日平均を下回っています。",
+        "価格は20日平均を上回っています。",
         "20日平均は50日平均を下回っています。",
-        "MACDの勢いは上向きです。",
-        "方向の強さは弱い水準です。"
+        "MACDの勢いは上向きです。"
       ]
     },
     "change_signals": {
@@ -35,16 +34,16 @@
         "active": false,
         "label": "改善兆候は未確定",
         "triggers": [
-          "MACDの勢いが上向き"
+          "MACDの勢いが上向き",
+          "価格が20日平均を上回る"
         ]
       },
       "deterioration": {
-        "active": true,
-        "label": "悪化兆候あり",
+        "active": false,
+        "label": "悪化兆候は未確定",
         "triggers": [
           "10日騰落がマイナス",
-          "-DIが+DIを上回る",
-          "価格が20日平均を下回る"
+          "-DIが+DIを上回る"
         ]
       }
     }
@@ -55,19 +54,18 @@
       "label": "日経先物",
       "status": "available",
       "status_label": "取得済み",
-      "price": 58850,
+      "price": 59900,
       "price_type": "清算値",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "current_phase": {
-        "key": "downturn_transition",
-        "label": "下落転換",
+        "key": "range",
+        "label": "レンジ",
         "confirmed": true,
-        "summary": "下向きの材料がそろい、下落局面への移行を確認しました。",
+        "summary": "上昇・下落のどちらも確定せず、往来が中心です。",
         "reasons": [
-          "価格は20日平均を下回っています。",
+          "価格は20日平均を上回っています。",
           "20日平均は50日平均を下回っています。",
-          "MACDの勢いは上向きです。",
-          "方向の強さは弱い水準です。"
+          "MACDの勢いは上向きです。"
         ]
       },
       "change_signals": {
@@ -75,83 +73,83 @@
           "active": false,
           "label": "改善兆候は未確定",
           "triggers": [
-            "MACDの勢いが上向き"
+            "MACDの勢いが上向き",
+            "価格が20日平均を上回る"
           ]
         },
         "deterioration": {
-          "active": true,
-          "label": "悪化兆候あり",
+          "active": false,
+          "label": "悪化兆候は未確定",
           "triggers": [
             "10日騰落がマイナス",
-            "-DIが+DIを上回る",
-            "価格が20日平均を下回る"
+            "-DIが+DIを上回る"
           ]
         }
       },
       "direction_scores": {
-        "long": 23,
-        "range": 42,
-        "short": 35,
+        "long": 24,
+        "range": 45,
+        "short": 31,
         "metric_kind": "directional_fit_not_probability"
       },
       "forecasts": {
         "two_weeks": {
           "horizon": "two_weeks",
           "label": "2週間",
-          "direction": "bearish",
-          "direction_label": "下落",
-          "confidence": "medium",
-          "confidence_label": "中",
-          "confidence_score": 54,
+          "direction": "neutral",
+          "direction_label": "横ばい",
+          "confidence": "high",
+          "confidence_label": "高",
+          "confidence_score": 84,
           "confidence_basis": "この資産・期間で方向指標が一致している度合い",
-          "summary": "短期の勢いから下落を基本とします。",
+          "summary": "短期の勢いから横ばいを基本とします。",
           "reasons": [
-            "価格と20日平均が下向き",
+            "価格と20日平均が上向き",
             "MACDが上向き",
             "10日騰落が下向き"
           ],
-          "change_condition": "抵抗線 61,900 を終値で上回る"
+          "change_condition": "支持線 56,420 または抵抗線 62,170 を終値で抜ける"
         },
         "one_month": {
           "horizon": "one_month",
           "label": "1か月",
           "direction": "bearish",
           "direction_label": "下落",
-          "confidence": "high",
-          "confidence_label": "高",
-          "confidence_score": 77,
+          "confidence": "medium",
+          "confidence_label": "中",
+          "confidence_score": 60,
           "confidence_basis": "この資産・期間で方向指標が一致している度合い",
           "summary": "中期の平均線構造から下落を基本とします。",
           "reasons": [
             "20日・50日平均が下向き",
-            "現在局面が下向き",
-            "DMIが下向き"
+            "DMIが下向き",
+            "価格と20日平均が上向き"
           ],
-          "change_condition": "抵抗線 61,900 を終値で上回る"
+          "change_condition": "抵抗線 62,170 を終値で上回る"
         }
       },
       "details": {
         "indicators": {
-          "ema20": 59366.883034,
-          "ema50": 61091.939443,
-          "rsi14": 46.372,
-          "macd": -719.496562,
-          "macd_signal": -759.453122,
-          "macd_histogram": 39.95656,
-          "atr14": 1518.71632,
-          "atr_percent": 2.581,
-          "adx14": 21.633,
-          "plus_di14": 21.72,
-          "minus_di14": 31.171,
-          "bollinger_upper": 62131.474657,
-          "bollinger_middle": 58891,
-          "bollinger_lower": 55650.525343,
-          "bollinger_bandwidth": 11.005,
-          "roc10": -3.746
+          "ema20": 59520.564076,
+          "ema50": 61174.269074,
+          "rsi14": 49.995,
+          "macd": -639.703879,
+          "macd_signal": -752.369874,
+          "macd_histogram": 112.665995,
+          "atr14": 1584.782785,
+          "atr_percent": 2.646,
+          "adx14": 15.433,
+          "plus_di14": 26.051,
+          "minus_di14": 29.072,
+          "bollinger_upper": 61790.579356,
+          "bollinger_middle": 59171,
+          "bollinger_lower": 56551.420644,
+          "bollinger_bandwidth": 8.854,
+          "roc10": -2.996
         },
         "levels": {
-          "support": 54400,
-          "resistance": 61900
+          "support": 56420,
+          "resistance": 62170
         },
         "data_quality": {
           "valid_bars": 252,
@@ -384,7 +382,7 @@
       "label": "NASDAQ",
       "status": "available",
       "status_label": "取得済み",
-      "price": 23448.498047,
+      "price": 23448.5,
       "price_type": "終値",
       "as_of": "2026-12-16",
       "current_phase": {
@@ -459,20 +457,20 @@
       },
       "details": {
         "indicators": {
-          "ema20": 24003.236602,
-          "ema50": 24788.184972,
+          "ema20": 24003.236788,
+          "ema50": 24788.185049,
           "rsi14": 41.683,
-          "macd": -460.351613,
-          "macd_signal": -433.69026,
-          "macd_histogram": -26.661353,
-          "atr14": 579.11742,
+          "macd": -460.351457,
+          "macd_signal": -433.690228,
+          "macd_histogram": -26.661229,
+          "atr14": 579.117141,
           "atr_percent": 2.47,
           "adx14": 28.23,
           "plus_di14": 16.592,
           "minus_di14": 31.627,
-          "bollinger_upper": 25036.208944,
-          "bollinger_middle": 23904.739453,
-          "bollinger_lower": 22773.269962,
+          "bollinger_upper": 25036.208884,
+          "bollinger_middle": 23904.739551,
+          "bollinger_lower": 22773.270217,
           "bollinger_bandwidth": 9.466,
           "roc10": -5.025
         },
@@ -601,7 +599,7 @@
   "daily_reversal": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-17T02:32:08Z",
+    "source_updated_at": "2026-12-17T07:32:02Z",
     "state": "flat",
     "side": null,
     "reason": "直近5営業日の動きは -1,090 円（ATRの0.69倍）で、行き過ぎていません",
@@ -618,7 +616,7 @@
   "buy_setup": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-17T02:32:08Z",
+    "source_updated_at": "2026-12-17T07:32:02Z",
     "state": "off",
     "reason": "きょうの引けで材料がそろったのは 0 個で、2 個に届いていません",
     "rule_version": "basecalc_buy_setup_2026_09_03_v1",
@@ -632,7 +630,7 @@
   "five_day_odds": {
     "status": "ok",
     "status_label": "取得済み",
-    "source_updated_at": "2026-12-17T02:32:08Z",
+    "source_updated_at": "2026-12-17T07:32:02Z",
     "rule_version": "basecalc_five_day_odds_2026_09_27_v1",
     "as_of": "2026-12-15T15:00:00Z",
     "horizon_sessions": 5,
